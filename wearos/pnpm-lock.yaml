@@ -25,8 +25,8 @@ importers:
         specifier: 58.0.9
         version: 58.0.9(expo@58.0.26)
       expo-modules-core:
-        specifier: 58.2.0
-        version: 58.2.0(react-native@0.88.1(@babel/core@7.29.7)(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
+        specifier: 58.2.4
+        version: 58.2.4(react-native@0.88.1(@babel/core@7.29.7)(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
       expo-secure-store:
         specifier: 58.0.3
         version: 58.0.3(expo@58.0.26)
@@ -1741,8 +1741,8 @@ packages:
       react-native-worklets:
         optional: true
 
-  expo-modules-core@58.2.0:
-    resolution: {integrity: sha512-Xt8rjT+so/SzQCB0q7MFpz/SlazIfy4MLid/tKIjp6nKQz/kpT0zDVp8LofSs3penSYOzot9ZB023LMWL58dUg==}
+  expo-modules-core@58.2.4:
+    resolution: {integrity: sha512-0KVWlRpXLfG0qIfKfVGsSDjfFJPh9HpynSlqufip2U6m8EkJSYy7W8R0w6x7eBfI7ePLPkpyrTXH3+3J3Un7fA==}
     peerDependencies:
       react: '*'
       react-native: 0.88.1
@@ -4527,7 +4527,7 @@ snapshots:
       react: 19.3.1
       react-native: 0.88.1(@babel/core@7.29.7)(@types/react@19.3.3)(react@19.3.1)
 
-  expo-modules-core@58.2.0(react-native@0.88.1(@babel/core@7.29.7)(@types/react@19.3.3)(react@19.3.1))(react@19.3.1):
+  expo-modules-core@58.2.4(react-native@0.88.1(@babel/core@7.29.7)(@types/react@19.3.3)(react@19.3.1))(react@19.3.1):
     dependencies:
       expo-modules-jsi: 58.0.24(react-native@0.88.1(@babel/core@7.29.7)(@types/react@19.3.3)(react@19.3.1))
       expo-modules-macros: 0.33.0
